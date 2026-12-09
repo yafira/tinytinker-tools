@@ -67,6 +67,12 @@ export const toolSections: ToolSection[] = [
         desc: "solve for Vout, R1, R2, or Vin + load check",
         tag: "calc",
       },
+      {
+        href: "/tools/adc-converter",
+        label: "adc converter",
+        desc: "raw adc counts ↔ voltage for 8–16 bit pins",
+        tag: "convert",
+      },
     ],
   },
   {
@@ -111,6 +117,12 @@ export const toolSections: ToolSection[] = [
         href: "/tools/binary-converter",
         label: "binary / hex",
         desc: "text & numbers → binary, hex, octal",
+        tag: "convert",
+      },
+      {
+        href: "/tools/base64",
+        label: "base64",
+        desc: "encode & decode text, utf-8 safe",
         tag: "convert",
       },
       {
