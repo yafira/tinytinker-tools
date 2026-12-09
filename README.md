@@ -33,6 +33,7 @@ tiny, focused utilities for makers, engineers, artists, crafters, creative techn
 | capacitor decoder    | 2-digit, 3-digit, EIA-198 codes → value              |
 | 555 timer calculator | astable & monostable frequency + timing              |
 | voltage divider      | solve for Vout, R1, R2, or Vin + load check          |
+| adc converter        | raw adc counts ↔ voltage for 8–16 bit pins           |
 
 ### e-textiles
 
@@ -47,6 +48,7 @@ tiny, focused utilities for makers, engineers, artists, crafters, creative techn
 | ---------------------- | --------------------------------------------- |
 | code identifier        | pattern matching for 41 programming languages |
 | binary / hex converter | text & numbers → binary, hex, octal, decimal  |
+| base64               | encode & decode text, utf-8 safe                    |
 | regex tester           | live highlighting, named groups, replace mode |
 | json formatter         | format, validate and minify json              |
 | timestamp converter    | unix timestamps ↔ human readable dates        |
