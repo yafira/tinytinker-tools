@@ -19,11 +19,22 @@ export interface Tool {
   nav?: string;
   desc: string;
   tag: ToolTag;
+  // iso date the tool was added, shows a "new" badge for 30 days
+  added?: string;
 }
 
 export interface ToolSection {
   label: string;
   tools: Tool[];
+}
+
+const NEW_BADGE_DAYS = 30;
+
+export function isNewTool(tool: Tool, now: number = Date.now()): boolean {
+  if (!tool.added) return false;
+  const added = Date.parse(tool.added);
+  if (Number.isNaN(added)) return false;
+  return now - added < NEW_BADGE_DAYS * 24 * 60 * 60 * 1000;
 }
 
 export const toolSections: ToolSection[] = [
@@ -72,6 +83,7 @@ export const toolSections: ToolSection[] = [
         label: "adc converter",
         desc: "raw adc counts ↔ voltage for 8–16 bit pins",
         tag: "convert",
+        added: "2026-12-09",
       },
     ],
   },
@@ -124,6 +136,7 @@ export const toolSections: ToolSection[] = [
         label: "base64",
         desc: "encode & decode text, utf-8 safe",
         tag: "convert",
+        added: "2026-12-09",
       },
       {
         href: "/tools/regex-tester",

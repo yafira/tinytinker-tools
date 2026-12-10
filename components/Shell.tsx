@@ -3,7 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import GitHubStars from "@/components/GitHubStars";
-import { toolSections } from "@/lib/tools";
+import { isNewTool, toolSections } from "@/lib/tools";
 import Tinkerbit from "@/components/tinkerbit/Tinkerbit";
 
 export default function Shell({
@@ -140,6 +140,23 @@ export default function Shell({
                   }}
                 >
                   {item.nav ?? item.label}
+                  {isNewTool(item) && (
+                    <span
+                      style={{
+                        marginLeft: 6,
+                        fontFamily: "var(--font-mono)",
+                        fontSize: 9,
+                        letterSpacing: "0.08em",
+                        padding: "1px 5px",
+                        borderRadius: 4,
+                        background: "var(--accent)",
+                        color: "#fff",
+                        verticalAlign: "middle",
+                      }}
+                    >
+                      new
+                    </span>
+                  )}
                 </Link>
               );
             })}

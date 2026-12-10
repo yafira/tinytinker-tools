@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
-import { toolSections, type ToolTag } from "@/lib/tools";
+import { isNewTool, toolSections, type ToolTag } from "@/lib/tools";
 
 type Tag = "all" | ToolTag;
 
@@ -117,6 +117,24 @@ export default function ToolGrid() {
                       }}
                     >
                       {tool.label}
+                      {isNewTool(tool) && (
+                        <span
+                          style={{
+                            marginLeft: 8,
+                            fontFamily: "var(--font-mono)",
+                            fontSize: 9,
+                            fontWeight: 500,
+                            letterSpacing: "0.08em",
+                            padding: "1px 5px",
+                            borderRadius: 4,
+                            background: "var(--accent)",
+                            color: "#fff",
+                            verticalAlign: "middle",
+                          }}
+                        >
+                          new
+                        </span>
+                      )}
                     </div>
                     <span className={`tag tag-${tool.tag}`}>{tool.tag}</span>
                   </div>
