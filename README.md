@@ -150,7 +150,7 @@ each tool is a single self-contained file. to add one:
 
 1. create a folder `app/tools/your-tool-name/`
 2. add `page.tsx` inside it — use `components/ToolPage.tsx` as the wrapper
-3. add one entry to `lib/tools.ts` (this feeds the sidebar, grid, and featured section)
+3. add one entry to `lib/tools.ts` (this feeds the sidebar, grid, and featured section). set `added` to today's date (`"YYYY-MM-DD"`) to show a "new" badge for 30 days
 4. open a pull request
 
 see [CONTRIBUTING.md](./CONTRIBUTING.md) for the full guide.
