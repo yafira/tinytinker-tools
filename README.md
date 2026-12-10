@@ -34,6 +34,7 @@ tiny, focused utilities for makers, engineers, artists, crafters, creative techn
 | 555 timer calculator | astable & monostable frequency + timing              |
 | voltage divider      | solve for Vout, R1, R2, or Vin + load check          |
 | adc converter        | raw adc counts ↔ voltage for 8–16 bit pins           |
+| battery life         | runtime from mAh and current draw, coin cell presets |
 
 ### e-textiles
 

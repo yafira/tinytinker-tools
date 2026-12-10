@@ -85,6 +85,13 @@ export const toolSections: ToolSection[] = [
         tag: "convert",
         added: "2026-12-09",
       },
+      {
+        href: "/tools/battery-life",
+        label: "battery life",
+        desc: "runtime from mAh and current draw, coin cell presets",
+        tag: "calc",
+        added: "2026-12-09",
+      },
     ],
   },
   {
