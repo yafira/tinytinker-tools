@@ -62,6 +62,7 @@ tiny, focused utilities for makers, engineers, artists, crafters, creative techn
 | glitch text      | zalgo, wide, mirror, morse, binary & more  |
 | zine filler      | placeholder text in 5 flavors              |
 | ascii generator  | big text, image → ascii, pattern generator |
+| syllable counter | syllables per line, checks for 5-7-5       |
 
 ### color & design
 

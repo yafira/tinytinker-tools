@@ -179,6 +179,13 @@ export const toolSections: ToolSection[] = [
         desc: "big text, image → ascii, patterns",
         tag: "gen",
       },
+      {
+        href: "/tools/syllable-counter",
+        label: "syllable counter",
+        desc: "syllables per line, checks for 5-7-5",
+        tag: "test",
+        added: "2026-12-09",
+      },
     ],
   },
   {
